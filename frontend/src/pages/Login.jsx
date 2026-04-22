@@ -21,7 +21,7 @@ export default function Login() {
       setLoading(true);
 
       const res = await axios.post(
-        "http://localhost:5000/api/login",
+        "https://mse2mock.onrender.com/api/login",
         form
       );
 

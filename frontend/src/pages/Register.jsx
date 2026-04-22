@@ -22,7 +22,7 @@ export default function Register() {
     try {
       setLoading(true);
 
-      await axios.post("http://localhost:5000/api/register", form);
+      await axios.post("https://mse2mock.onrender.com/api/register", form);
 
       alert("Registration Successful");
       nav("/login");

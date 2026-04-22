@@ -26,7 +26,7 @@ export default function Dashboard() {
   /* ---------------- Get User From MongoDB ---------------- */
   const fetchProfile = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/profile", {
+      const res = await axios.get("https://mse2mock.onrender.com/api/profile", {
         headers: {
           Authorization: token,
         },
@@ -50,7 +50,7 @@ export default function Dashboard() {
   const updateCourse = async () => {
     try {
       await axios.put(
-        "http://localhost:5000/api/update-course",
+        "https://mse2mock.onrender.com/api/update-course",
         { course },
         {
           headers: { Authorization: token },
@@ -68,7 +68,7 @@ export default function Dashboard() {
   const updatePassword = async () => {
     try {
       await axios.put(
-        "http://localhost:5000/api/update-password",
+        "https://mse2mock.onrender.com/api/update-password",
         {
           oldPassword: password,
           newPassword: password,
